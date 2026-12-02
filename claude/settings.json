@@ -81,9 +81,11 @@
   "model": "opus",
   "modelSettings": {
     "claude-opus-5-5": {
+      "autoCompactWindow": 1000000,
       "effortLevel": "high"
     },
     "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000,
       "effortLevel": "high"
     }
   },
