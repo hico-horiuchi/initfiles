@@ -62,6 +62,7 @@ install:
 	mkdir -p $(HOME)/.config/hunk
 	mkdir -p $(HOME)/.config/pip
 	mkdir -p $(HOME)/.config/powerline-shell
+	mkdir -p $(HOME)/.config/sheprd
 	mkdir -p $(HOME)/.config/uv
 	mkdir -p $(HOME)/.copilot
 	mkdir -p $(HOME)/.docker
@@ -94,7 +95,7 @@ install:
 	ln -fns $(PWD)/github/gh-copilot_config.yml      $(HOME)/.config/gh-copilot/config.yml
 	ln -fns $(PWD)/github/copilot_config.json        $(HOME)/.copilot/config.json
 	ln -fns $(PWD)/herdr/config.toml                 $(HOME)/.config/herdr/config.toml
-	ln -fns $(PWD)/herdr/config-gpui.local.toml      $(HOME)/.config/herdr/config-gpui.local.toml
+	ln -fns $(PWD)/herdr/config-gpui.local.toml      $(HOME)/.config/sheprd/config-gpui.local.toml
 	ln -fns $(PWD)/homebrew/Brewfile                 $(HOME)/.Brewfile
 	ln -fns $(PWD)/hunk/config.toml                  $(HOME)/.config/hunk/config.toml
 	ln -fns $(PWD)/lazygit/config.yml                $(HOME)/Library/Application\ Support/lazygit/config.yml

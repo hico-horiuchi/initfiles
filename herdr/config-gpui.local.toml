@@ -10,6 +10,9 @@ theme = "light:Catppuccin Latte,dark:Catppuccin Mocha"
 license_accepted = true
 port = 65200
 
+[edge_light]
+enabled = false
+
 [features]
 acp_chats = false
 
