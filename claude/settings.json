@@ -8,8 +8,10 @@
   "cleanupPeriodDays": 365,
   "disableDeepLinkRegistration": "disable",
   "enabledPlugins": {
+    "cognitive-rhythm-writing@synced": false,
     "esa@esa-skills": true,
     "gopls-lsp@claude-plugins-official": true,
+    "japanese-tech-writing@synced": false,
     "md-prompt@nogu66": true,
     "ponytail@ponytail": true,
     "postman@claude-plugins-official": false,
