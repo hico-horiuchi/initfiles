@@ -24,6 +24,9 @@ size = 15.0
 [sound]
 volume = 100
 
+[suggestions]
+enabled = false
+
 [tabs]
 family = "Liga Ricty for Powerline"
 size = 15.0
