@@ -5,6 +5,7 @@
     "commit": "Co-authored-by: Claude <noreply@anthropic.com>",
     "pr": "Generated with Claude Code"
   },
+  "autoCompactWindow": 1000000,
   "cleanupPeriodDays": 365,
   "disableDeepLinkRegistration": "disable",
   "enabledPlugins": {
@@ -81,16 +82,6 @@
   },
   "language": "japanese",
   "model": "opus",
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "autoCompactWindow": 1000000,
-      "effortLevel": "high"
-    },
-    "claude-sonnet-5-5": {
-      "autoCompactWindow": 1000000,
-      "effortLevel": "high"
-    }
-  },
   "permissions": {
     "allow": [
       "Artifact",
