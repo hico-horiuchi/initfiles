@@ -23,6 +23,7 @@
     "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS": "1",
     "CLAUDE_CODE_NO_FLICKER": "1",
     "CLAUDE_CODE_THRIFTY_SONIC": "0",
+    "FORCE_HYPERLINK": "1",
     "GIT_AUTHOR_EMAIL": "12ff5b8@gmail.com",
     "GIT_AUTHOR_NAME": "Akihiko Horiuchi",
     "GIT_COMMITTER_EMAIL": "12ff5b8@gmail.com",
