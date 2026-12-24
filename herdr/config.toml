@@ -46,8 +46,10 @@ command = "claude"
 # lazygit
 [[keys.command]]
 key = "prefix+ctrl+g"
-type = "pane"
+type = "popup"
 command = "lazygit"
+width = "80%"
+height = "80%"
 
 # herdr-annotate
 [[keys.command]]
