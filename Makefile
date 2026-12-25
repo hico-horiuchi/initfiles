@@ -70,6 +70,7 @@ install:
 	mkdir -p $(HOME)/Library/Application\ Support/Code/User/
 	mkdir -p $(HOME)/Library/Application\ Support/lazygit
 	mkdir -p $(HOME)/Library/Application\ Support/pypoetry
+	mkdir -p $(HOME)/Library/Application\ Support/rtk
 
 	ln -fns $(PWD)/asdf/asdfrc                       $(HOME)/.asdfrc
 	ln -fns $(PWD)/asdf/default-cloud-sdk-components $(HOME)/.default-cloud-sdk-components
@@ -104,6 +105,7 @@ install:
 	ln -fns $(PWD)/pip/pip.conf                      $(HOME)/.config/pip/pip.conf
 	ln -fns $(PWD)/poetry/config.toml                $(HOME)/Library/Application\ Support/pypoetry/config.toml
 	ln -fns $(PWD)/powerline-shell/config.json       $(HOME)/.config/powerline-shell/config.json
+	ln -fns $(PWD)/rtk/config.toml                   $(HOME)/Library/Application\ Support/rtk/config.toml
 	ln -fns $(PWD)/skk/yaskkserv2.conf               $(HOME)/.local/share/yaskkserv2/yaskkserv2.conf
 	ln -fns $(PWD)/tmux/tmux.conf                    $(HOME)/.tmux.conf
 	ln -fns $(PWD)/uv/uv.toml                        $(HOME)/.config/uv/uv.toml
