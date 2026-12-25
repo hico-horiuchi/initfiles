@@ -223,10 +223,6 @@
     "enableWeakerNetworkIsolation": true,
     "enabled": true,
     "excludedCommands": [
-      "docker",
-      "nerdctl",
-      "podman",
-      "kubectl",
       "gcloud logging logs list *",
       "gcloud logging metrics describe *",
       "gcloud logging metrics list *",
