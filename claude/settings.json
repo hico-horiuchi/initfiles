@@ -180,8 +180,8 @@
       "Bash(gcloud * add-iam-policy-binding *)",
       "Bash(gcloud * remove-iam-policy-binding *)",
       "Bash(gcloud * set-iam-policy *)",
-      "Bash(gcloud auth print-*)",
-      "Bash(gcloud secrets versions access *)"
+      "Bash(gcloud * print-*)",
+      "Bash(gcloud * versions access *)"
     ],
     "disableBypassPermissionsMode": "disable"
   },
